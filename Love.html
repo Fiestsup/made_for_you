@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#060d27">
+<title>For you</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<main class="scene" id="intro">
+  <h1>I made something for you</h1>
+  <p>Tap the candle to light it.</p>
+  <button id="light" type="button" aria-label="Light the candle">
+    <span class="wax"><i class="wick"></i><i class="flame"></i></span>
+  </button>
+</main>
+
+<main class="scene" id="story" hidden>
+  <figure class="photo rev" data-t="500">
+    <img src="assets/photo.jpg" alt="Two hands gently holding a lit candle above a pool of floating candles">
+  </figure>
+  <p class="msg rev" data-t="2600">Of all the lights I’ve ever seen,</p>
+  <p class="msg rev" data-t="4600">you’re the one I want to hold on to.</p>
+  <p class="msg gap rev" data-t="7400">I want to tell you how much I love you</p>
+  <p class="msg rev" data-t="9800">and how much I want to be with you for a long time.</p>
+  <p class="fin rev" data-t="13000">I love you <b>♥</b></p>
+  <button id="again" class="rev" data-t="16500" type="button">Watch again</button>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
